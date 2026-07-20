@@ -1,4 +1,4 @@
-# ⚡️ Hi, I'm [MINO]
+# ⚡️ Hi, I'm MINO
 **Creative Technologist | Visual Director | Engineering Student**
 
 ---
