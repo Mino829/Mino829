@@ -1,9 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <style>
+    .pulse { opacity: 0; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .pulse { animation: signal-flow 3.6s linear infinite; }
+      .pulse-lower { animation-delay: 160ms; }
+      .output { animation: signal-receive 3.6s ease-out infinite; }
+    }
+
+    @keyframes signal-flow {
+      0% { opacity: 0; stroke-dashoffset: 32; }
+      5%, 30% { opacity: 1; }
+      40%, 100% { opacity: 0; stroke-dashoffset: -100; }
+    }
+
+    @keyframes signal-receive {
+      0%, 28%, 53%, 100% { fill: #242938; }
+      36% { fill: #7c5ac2; }
+    }
+  </style>
+  <defs>
+    <path id="upper-link" d="M19 16h2c4 0 4 8 8 8" pathLength="100"/>
+    <path id="lower-link" d="M19 32h2c4 0 4-8 8-8" pathLength="100"/>
+  </defs>
   <rect width="48" height="48" rx="11" fill="#242938"/>
   <g fill="none" stroke="#c4b5fd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M19 16h2c4 0 4 8 8 8m-10 8h2c4 0 4-8 8-8"/>
+    <use href="#upper-link"/>
+    <use href="#lower-link"/>
+    <g stroke="#f1e8ff" stroke-width="2.5" stroke-dasharray="32 100">
+      <use href="#upper-link" class="pulse"/>
+      <use href="#lower-link" class="pulse pulse-lower"/>
+    </g>
     <rect x="10" y="12" width="9" height="8" rx="2"/>
     <rect x="10" y="28" width="9" height="8" rx="2"/>
-    <rect x="29" y="20" width="9" height="8" rx="2"/>
+    <rect x="29" y="20" width="9" height="8" rx="2" class="output" fill="#242938"/>
   </g>
 </svg>
