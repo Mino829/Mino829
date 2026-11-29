@@ -5,6 +5,7 @@ from collections import Counter
 from html import escape
 from pathlib import Path
 from urllib.request import Request, urlopen
+from xml.etree import ElementTree as ET
 
 
 RADIUS = 80
@@ -106,6 +107,10 @@ def render_languages(counts):
     if len(languages) > 6:
         languages = languages[:6] + [("Other", total - sum(size for _, size in languages[:6]))]
 
+    defs = ET.parse(Path(__file__).with_name("language-icons.xml")).getroot()
+    icons = {icon.attrib.pop("data-language"): icon for icon in defs.findall("symbol")}
+    used_icons = {}
+
     segments, rows, details = [], [], []
     consumed = 0
     for index, (language, size) in enumerate(languages):
@@ -116,17 +121,23 @@ def render_languages(counts):
         ratio = 100 * size / total
         percent = f"{ratio:.1f}%" if ratio >= 0.05 else "&lt;0.1%"
         label = escape(language)
-        y = 43 + 23 * index
+        icon = icons.get(language, icons[""])
+        icon_id = icon.attrib["id"]
+        used_icons[icon_id] = icon
+        y = 43 + 26 * index
         segments.append(f'    <rect x="{12 + start:.3f}" y="5" width="{end - start:.3f}" height="12" fill="{color}"/>')
         rows.append(
             f'    <circle cx="17" cy="{y - 5}" r="4" fill="{color}"/>\n'
-            f'    <text x="30" y="{y}">{label}</text>\n'
+            f'    <use href="#{icon_id}" x="28" y="{y - 15}" width="20" height="20"/>\n'
+            f'    <text x="56" y="{y}">{label}</text>\n'
             f'    <text x="348" y="{y}" text-anchor="end">{percent}</text>'
         )
         details.append(f"{label}: {percent}")
 
     description = "; ".join(details) or "No language data"
-    height = 30 + 23 * max(1, len(languages))
+    height = 30 + 26 * max(1, len(languages))
+    defs[:] = [defs.find("metadata"), *used_icons.values()]
+    sprite = ET.tostring(defs, encoding="unicode")
     bar = "\n".join(segments)
     legend = "\n".join(rows) or '    <text x="180" y="43" text-anchor="middle">No language data</text>'
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="360" height="{height}" viewBox="0 0 360 {height}" role="img" aria-labelledby="language-title language-description">
@@ -136,6 +147,7 @@ def render_languages(counts):
     text {{ fill: #576477; font-size: 14px; font-weight: 600; }}
     @media (prefers-color-scheme: dark) {{ text {{ fill: #cdd9e5; }} }}
   </style>
+  {sprite}
   <clipPath id="language-bar"><rect x="12" y="5" width="336" height="12" rx="6"/></clipPath>
   <rect x="12" y="5" width="336" height="12" rx="6" fill="#7888a0" opacity=".25"/>
   <g clip-path="url(#language-bar)">
