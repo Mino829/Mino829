@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="172" viewBox="0 0 380 172">
+  <style>
+    :root { --edge-time: 1.6s; }
+    .label { fill: #697688; }
+    .trace, .flare { opacity: 0; }
+
+    @media (prefers-color-scheme: dark) {
+      .label { fill: #cdd9e5; }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .trace {
+        opacity: 1;
+        animation: travel calc(3 * var(--edge-time)) linear infinite;
+      }
+      .flare { animation: light calc(3 * var(--edge-time)) ease-out infinite; }
+      .flare-right { animation-delay: var(--edge-time); }
+      .flare-left { animation-delay: calc(2 * var(--edge-time)); }
+    }
+
+    @keyframes travel {
+      from { stroke-dashoffset: .3; }
+      to { stroke-dashoffset: -2.7; }
+    }
+
+    @keyframes light {
+      0% { opacity: .85; r: 3.5px; }
+      16%, 100% { opacity: 0; r: 11px; }
+    }
+  </style>
+  <defs>
+    <path id="perimeter" d="M190 35 256 150H124Z" pathLength="3"/>
+    <linearGradient id="outline" x1="124" y1="150" x2="256" y2="150" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#087d88"/>
+      <stop offset="1" stop-color="#7655c5"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="124" y1="150" x2="256" y2="150" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#18b5b7"/>
+      <stop offset="1" stop-color="#a47af2"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M190 60.5 234 137.2H146Z M190 86 212 124.4H168Z M190 35v76.7m0 0-66 38.3m66-38.3 66 38.3" stroke="#7888a0" stroke-opacity=".4"/>
+    <use href="#perimeter" stroke="url(#outline)" stroke-width="1.5"/>
+    <use href="#perimeter" class="trace" stroke="url(#signal)" stroke-width="3" stroke-dasharray=".3 2.7" stroke-dashoffset=".3"/>
+  </g>
+  <g>
+    <circle cx="190" cy="35" r="3.5" fill="#6075ac"/>
+    <circle cx="256" cy="150" r="3.5" fill="#7655c5"/>
+    <circle cx="124" cy="150" r="3.5" fill="#087d88"/>
+    <circle cx="190" cy="35" r="3.5" fill="#719cf3" class="flare"/>
+    <circle cx="256" cy="150" r="3.5" fill="#a47af2" class="flare flare-right"/>
+    <circle cx="124" cy="150" r="3.5" fill="#18b5b7" class="flare flare-left"/>
+  </g>
+  <g class="label" font-family="system-ui, sans-serif" font-size="15" font-weight="600">
+    <text x="190" y="20" text-anchor="middle">Engineering</text>
+    <text x="112" y="155" text-anchor="end">Visual Design</text>
+    <text x="268" y="155">Real-time</text>
+  </g>
+</svg>

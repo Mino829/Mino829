@@ -6,13 +6,15 @@
 
 システムを組む。映像をデザインする。
 
-<p><img src="assets/code-to-canvas.svg" alt="コードエディターから図形のデザインキャンバスへつながるイラスト" width="640"></p>
-
-CS student at SIT · Japan
+<p><img src="assets/creative-triangle.svg" alt="Engineering・Visual Design・Real-timeの3軸をつなぐ三角形" width="380"></p>
 
 </div>
 
 ---
+
+## About Me
+
+芝浦工業大学で情報系を学んでいます。開発ツールやWebのバックエンドをつくる一方で、TouchDesignerでのライブ映像制作や、来場者が参加する展示にも取り組んでいます。
 
 ## Selected Work
 
@@ -36,6 +38,18 @@ CS student at SIT · Japan
 </p>
 
 ---
+
+## GitHub Reach
+
+![フォロワー・スター・公開リポジトリ・フォークを示す4軸グラフ](assets/github-reach.svg)
+
+GitHubの公開データを日次で集計。プロフィールの閲覧数ではありません。
+
+## GitHub Languages
+
+![公開リポジトリの言語別コード量の割合](assets/github-languages.svg)
+
+フォークを除く公開リポジトリを対象に、GitHubが言語別に集計したバイト数から算出しています。
 
 ## GitHub Activity
 

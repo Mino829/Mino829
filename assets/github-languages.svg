@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="191" viewBox="0 0 360 191" role="img" aria-labelledby="language-title language-description">
+  <title id="language-title">GitHub language breakdown</title>
+  <desc id="language-description">Go: 38.3%; TypeScript: 24.0%; JavaScript: 21.3%; Python: 10.6%; CSS: 3.0%; Java: 1.5%; Other: 1.4%</desc>
+  <style>
+    text { fill: #576477; font-size: 14px; font-weight: 600; }
+    @media (prefers-color-scheme: dark) { text { fill: #cdd9e5; } }
+  </style>
+  <clipPath id="language-bar"><rect x="12" y="5" width="336" height="12" rx="6"/></clipPath>
+  <rect x="12" y="5" width="336" height="12" rx="6" fill="#7888a0" opacity=".25"/>
+  <g clip-path="url(#language-bar)">
+    <rect x="12.000" y="5" width="128.852" height="12" fill="#178b95"/>
+    <rect x="140.852" y="5" width="80.571" height="12" fill="#8b67cb"/>
+    <rect x="221.423" y="5" width="71.731" height="12" fill="#397bbf"/>
+    <rect x="293.154" y="5" width="35.474" height="12" fill="#d96d54"/>
+    <rect x="328.628" y="5" width="9.922" height="12" fill="#d6a136"/>
+    <rect x="338.550" y="5" width="4.897" height="12" fill="#548b60"/>
+    <rect x="343.447" y="5" width="4.553" height="12" fill="#828b98"/>
+  </g>
+  <g font-family="system-ui, sans-serif">
+    <circle cx="17" cy="38" r="4" fill="#178b95"/>
+    <text x="30" y="43">Go</text>
+    <text x="348" y="43" text-anchor="end">38.3%</text>
+    <circle cx="17" cy="61" r="4" fill="#8b67cb"/>
+    <text x="30" y="66">TypeScript</text>
+    <text x="348" y="66" text-anchor="end">24.0%</text>
+    <circle cx="17" cy="84" r="4" fill="#397bbf"/>
+    <text x="30" y="89">JavaScript</text>
+    <text x="348" y="89" text-anchor="end">21.3%</text>
+    <circle cx="17" cy="107" r="4" fill="#d96d54"/>
+    <text x="30" y="112">Python</text>
+    <text x="348" y="112" text-anchor="end">10.6%</text>
+    <circle cx="17" cy="130" r="4" fill="#d6a136"/>
+    <text x="30" y="135">CSS</text>
+    <text x="348" y="135" text-anchor="end">3.0%</text>
+    <circle cx="17" cy="153" r="4" fill="#548b60"/>
+    <text x="30" y="158">Java</text>
+    <text x="348" y="158" text-anchor="end">1.5%</text>
+    <circle cx="17" cy="176" r="4" fill="#828b98"/>
+    <text x="30" y="181">Other</text>
+    <text x="348" y="181" text-anchor="end">1.4%</text>
+  </g>
+</svg>
