@@ -29,7 +29,11 @@ CS student at SIT · Japan
 
 - **Custom VJ System** — TouchDesignerで構築した、ライブで音と映像をリアルタイムに扱うパフォーマンスシステム。
 
-`TouchDesigner` `Unreal Engine 5` `Blender` `DaVinci Resolve`
+<p>
+  <img src="assets/touchdesigner-node-icon.svg" alt="TouchDesigner" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=unreal,blender&amp;theme=dark" alt="Unreal Engine 5, Blender" height="48">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/DaVinci_Resolve_17_logo.svg/120px-DaVinci_Resolve_17_logo.svg.png" alt="DaVinci Resolve" width="48" height="48">
+</p>
 
 ---
 
