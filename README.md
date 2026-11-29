@@ -18,8 +18,8 @@ CS student at SIT · Japan
 
 ### 01 / Engineering
 
-- **Multi-threaded Chat Server** — C++で実装した、複数の接続を並行処理するスレッドセーフなチャットサーバー。
-- **Automated Media Scraper** — メディア出演情報を自動収集し、Notionに整理。GoとDockerを使い、Raspberry Piで運用。
+- **[umlgen](https://github.com/Mino829/umlgen)** — Java・GoのソースコードからUML図を生成するCLI。Gitコミット間でクラス関係の変化も可視化できる。
+- **[TRACE Backend](https://github.com/Mino829/TRACE_B)** — 芝浦祭の参加型展示向けのGo・PostgreSQLバックエンド。参加者が選んだ撮影地点から経路を再構成し、会場の3D演出につなぐ。
 
 ![C, C++, Go, Python, Java, TypeScript, JavaScript](https://skillicons.dev/icons?i=c,cpp,go,py,java,ts,js&theme=dark&perline=7)
 
