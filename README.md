@@ -2,66 +2,33 @@
 
 # MINO
 
-<p><img src="assets/waveform.gif" alt="ループするオーディオ波形のアニメーション" width="640"></p>
+**Software Engineer × Visual Designer**
 
-**Creative Technologist · Visual Director · Engineering Student**
+システムを組む。映像をデザインする。
 
-Code × Visuals × Real-time Experiences
+<p><img src="assets/code-to-canvas.svg" alt="コードエディターから図形のデザインキャンバスへつながるイラスト" width="640"></p>
 
-CS student at SIT, based in Japan.
+CS student at SIT · Japan
 
 </div>
 
 ---
 
-## About
+## Selected Work
 
-コードと映像のあいだで、つくっています。システム開発からリアルタイムのビジュアル表現まで、技術とクリエイティブの両方に取り組んでいます。
+### 01 / Engineering
 
-## Tech Stack & Tools
+- **Multi-threaded Chat Server** — C++で実装した、複数の接続を並行処理するスレッドセーフなチャットサーバー。
+- **Automated Media Scraper** — メディア出演情報を自動収集し、Notionに整理。GoとDockerを使い、Raspberry Piで運用。
 
-### Languages
+`C` `C++` `Go` `Python` `Java` `TypeScript` `JavaScript`  
+`Linux / Lubuntu` `Raspberry Pi` `Docker` `Vim`
 
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,go,py,java,ts,js&amp;theme=dark&amp;perline=7" alt="C, C++, Go, Python, Java, TypeScript, JavaScript">
-</p>
+### 02 / Visual Design
 
-### Environment
+- **Custom VJ System** — TouchDesignerで構築した、ライブで音と映像をリアルタイムに扱うパフォーマンスシステム。
 
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,raspberrypi,docker,vim&amp;theme=dark" alt="Linux, Raspberry Pi, Docker, Vim">
-</p>
-<p>
-  <img alt="Lubuntu" src="https://img.shields.io/badge/Lubuntu-0068C8?style=for-the-badge">
-</p>
-
-### Visual & Creative
-
-<p>
-  <img src="https://skillicons.dev/icons?i=unreal,blender&amp;theme=dark" alt="Unreal Engine 5, Blender">
-</p>
-<p>
-  <img alt="TouchDesigner" src="https://img.shields.io/badge/TouchDesigner-292929?style=for-the-badge">
-  <img alt="DaVinci Resolve" src="https://img.shields.io/badge/DaVinci%20Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white">
-</p>
-
-## Skills
-
-- **Systems programming** — C++によるマルチスレッド・スレッドセーフなサーバー開発
-- **Automation** — Go・Docker・Raspberry Piを使った情報収集と外部API連携
-- **Real-time visuals** — TouchDesignerを使ったライブ向けの映像システム制作
-- **3D & post-production** — Unreal Engine 5・Blender・DaVinci Resolve
-
-## Featured Projects
-
-### Custom VJ System
-TouchDesignerで制作した、リアルタイムのオーディオビジュアル・パフォーマンスシステム。
-
-### Automated Media Scraper
-Go・Docker・Notion APIを使い、メディア出演情報などを自動収集・整理。Raspberry Pi上で稼働。
-
-### Multi-threaded Chat Server
-C++で実装した、スレッドセーフでパフォーマンスを意識したチャットサーバー。
+`TouchDesigner` `Unreal Engine 5` `Blender` `DaVinci Resolve`
 
 ---
 
