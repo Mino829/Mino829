@@ -21,7 +21,8 @@ CS student at SIT · Japan
 - **Multi-threaded Chat Server** — C++で実装した、複数の接続を並行処理するスレッドセーフなチャットサーバー。
 - **Automated Media Scraper** — メディア出演情報を自動収集し、Notionに整理。GoとDockerを使い、Raspberry Piで運用。
 
-`C` `C++` `Go` `Python` `Java` `TypeScript` `JavaScript`  
+![C, C++, Go, Python, Java, TypeScript, JavaScript](https://skillicons.dev/icons?i=c,cpp,go,py,java,ts,js&theme=dark&perline=7)
+
 `Linux / Lubuntu` `Raspberry Pi` `Docker` `Vim`
 
 ### 02 / Visual Design
@@ -32,8 +33,10 @@ CS student at SIT · Japan
 
 ---
 
-<div align="center">
+## GitHub Activity
 
-[Explore my repositories →](https://github.com/Mino829?tab=repositories)
+コミットやプルリクエストなど、過去1年間のコントリビューション。
 
-</div>
+![GitHubのコントリビューションカレンダー](https://ghchart.rshah.org/087d88/Mino829)
+
+[View public commits →](https://github.com/search?q=author%3AMino829&type=commits&s=committer-date&o=desc) · [Explore my repositories →](https://github.com/Mino829?tab=repositories)
