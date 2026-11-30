@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="268" viewBox="0 0 360 268" role="img" aria-labelledby="reach-title reach-description">
   <title id="reach-title">GitHub public reach</title>
-  <desc id="reach-description">15 followers, 8 stars, 19 public repositories, and 2 forks. All axes share a scale of 0 to 20.</desc>
+  <desc id="reach-description">15 followers, 8 stars, 19 public repositories, and 3 forks. All axes share a scale of 0 to 20.</desc>
   <style>
     .label { fill: #687589; font-size: 14px; font-weight: 600; }
     .value { fill: #7060b0; font-size: 21px; font-weight: 700; }
@@ -23,12 +23,12 @@
     <polygon points="180.00,74.00 240.00,134.00 180.00,194.00 120.00,134.00"/>
     <polygon points="180.00,54.00 260.00,134.00 180.00,214.00 100.00,134.00"/>
   </g>
-  <polygon points="180.00,74.00 212.00,134.00 180.00,210.00 172.00,134.00" fill="url(#reach)" fill-opacity=".19" stroke="url(#reach)" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="180.00,74.00 212.00,134.00 180.00,210.00 168.00,134.00" fill="url(#reach)" fill-opacity=".19" stroke="url(#reach)" stroke-width="2" stroke-linejoin="round"/>
   <g fill="url(#reach)">
     <circle cx="180.00" cy="74.00" r="3.5"/>
     <circle cx="212.00" cy="134.00" r="3.5"/>
     <circle cx="180.00" cy="210.00" r="3.5"/>
-    <circle cx="172.00" cy="134.00" r="3.5"/>
+    <circle cx="168.00" cy="134.00" r="3.5"/>
   </g>
   <g font-family="system-ui, sans-serif">
     <g text-anchor="middle">
@@ -39,7 +39,7 @@
     </g>
     <g text-anchor="end">
       <text class="label" x="87" y="129">Forks</text>
-      <text class="value" x="87" y="152">2</text>
+      <text class="value" x="87" y="152">3</text>
       <text class="scale" x="342" y="258">Scale: 0–20</text>
     </g>
     <text class="label" x="273" y="129">Stars</text>

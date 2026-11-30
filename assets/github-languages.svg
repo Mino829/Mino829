@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="212" viewBox="0 0 360 212" role="img" aria-labelledby="language-title language-description">
   <title id="language-title">GitHub language breakdown</title>
-  <desc id="language-description">Go: 38.3%; TypeScript: 24.0%; JavaScript: 21.3%; Python: 10.7%; CSS: 2.9%; Java: 1.5%; Other: 1.4%</desc>
+  <desc id="language-description">Go: 39.4%; TypeScript: 23.4%; JavaScript: 20.9%; Python: 10.5%; CSS: 2.9%; Java: 1.4%; Other: 1.5%</desc>
   <style>
     text { fill: #576477; font-size: 14px; font-weight: 600; }
     @media (prefers-color-scheme: dark) { text { fill: #cdd9e5; } }
@@ -84,31 +84,31 @@ SOFTWARE.
   <clipPath id="language-bar"><rect x="12" y="5" width="336" height="12" rx="6"/></clipPath>
   <rect x="12" y="5" width="336" height="12" rx="6" fill="#7888a0" opacity=".25"/>
   <g clip-path="url(#language-bar)">
-    <rect x="12.000" y="5" width="128.712" height="12" fill="#178b95"/>
-    <rect x="140.712" y="5" width="80.483" height="12" fill="#8b67cb"/>
-    <rect x="221.195" y="5" width="71.652" height="12" fill="#397bbf"/>
-    <rect x="292.847" y="5" width="35.802" height="12" fill="#d96d54"/>
-    <rect x="328.649" y="5" width="9.911" height="12" fill="#d6a136"/>
-    <rect x="338.560" y="5" width="4.892" height="12" fill="#548b60"/>
-    <rect x="343.452" y="5" width="4.548" height="12" fill="#828b98"/>
+    <rect x="12.000" y="5" width="132.411" height="12" fill="#178b95"/>
+    <rect x="144.411" y="5" width="78.785" height="12" fill="#8b67cb"/>
+    <rect x="223.196" y="5" width="70.140" height="12" fill="#397bbf"/>
+    <rect x="293.336" y="5" width="35.259" height="12" fill="#d96d54"/>
+    <rect x="328.595" y="5" width="9.702" height="12" fill="#d6a136"/>
+    <rect x="338.297" y="5" width="4.813" height="12" fill="#548b60"/>
+    <rect x="343.110" y="5" width="4.890" height="12" fill="#828b98"/>
   </g>
   <g font-family="system-ui, sans-serif">
     <circle cx="17" cy="38" r="4" fill="#178b95"/>
     <use href="#lang-go" x="28" y="28" width="20" height="20"/>
     <text x="56" y="43">Go</text>
-    <text x="348" y="43" text-anchor="end">38.3%</text>
+    <text x="348" y="43" text-anchor="end">39.4%</text>
     <circle cx="17" cy="64" r="4" fill="#8b67cb"/>
     <use href="#lang-ts" x="28" y="54" width="20" height="20"/>
     <text x="56" y="69">TypeScript</text>
-    <text x="348" y="69" text-anchor="end">24.0%</text>
+    <text x="348" y="69" text-anchor="end">23.4%</text>
     <circle cx="17" cy="90" r="4" fill="#397bbf"/>
     <use href="#lang-js" x="28" y="80" width="20" height="20"/>
     <text x="56" y="95">JavaScript</text>
-    <text x="348" y="95" text-anchor="end">21.3%</text>
+    <text x="348" y="95" text-anchor="end">20.9%</text>
     <circle cx="17" cy="116" r="4" fill="#d96d54"/>
     <use href="#lang-py" x="28" y="106" width="20" height="20"/>
     <text x="56" y="121">Python</text>
-    <text x="348" y="121" text-anchor="end">10.7%</text>
+    <text x="348" y="121" text-anchor="end">10.5%</text>
     <circle cx="17" cy="142" r="4" fill="#d6a136"/>
     <use href="#lang-css" x="28" y="132" width="20" height="20"/>
     <text x="56" y="147">CSS</text>
@@ -116,10 +116,10 @@ SOFTWARE.
     <circle cx="17" cy="168" r="4" fill="#548b60"/>
     <use href="#lang-java" x="28" y="158" width="20" height="20"/>
     <text x="56" y="173">Java</text>
-    <text x="348" y="173" text-anchor="end">1.5%</text>
+    <text x="348" y="173" text-anchor="end">1.4%</text>
     <circle cx="17" cy="194" r="4" fill="#828b98"/>
     <use href="#lang-other" x="28" y="184" width="20" height="20"/>
     <text x="56" y="199">Other</text>
-    <text x="348" y="199" text-anchor="end">1.4%</text>
+    <text x="348" y="199" text-anchor="end">1.5%</text>
   </g>
 </svg>
